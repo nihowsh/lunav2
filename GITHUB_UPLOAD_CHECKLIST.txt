@@ -1,0 +1,79 @@
+═══════════════════════════════════════════════════════════
+📤 UPLOAD THESE FILES TO GITHUB FOR RENDER DEPLOYMENT
+═══════════════════════════════════════════════════════════
+
+✅ ROOT FILES (Upload to repository root):
+1. bot.js
+2. index.js
+3. bot_selfbot_trigger.js
+4. database.js
+5. deploy-commands.js
+6. package.json
+7. README.md
+8. .gitignore
+9. BOT_SETUP.md
+10. render.yaml  ⭐ NEW - Required for Render
+11. install.sh   ⭐ NEW - Required for Render
+12. Aptfile      ⭐ NEW - Required for Render
+
+✅ CREATE FOLDER: botCommands/
+   Upload ALL 35 files from botCommands folder including:
+   - downloadvideo.js (the fixed version with RedGifs API)
+   - All other bot command files
+
+✅ CREATE FOLDER: Commands/
+   Upload ALL 7 files from Commands folder:
+   - broadcast.js
+   - cembed.js
+   - help.js
+   - info.js
+   - loop.js
+   - ping.js
+   - purge.js
+
+═══════════════════════════════════════════════════════════
+🚀 RENDER DEPLOYMENT STEPS
+═══════════════════════════════════════════════════════════
+
+1. Upload all files above to GitHub with correct folder structure
+
+2. Go to https://render.com and create account
+
+3. Click "New +" → "Web Service"
+
+4. Connect your GitHub repository
+
+5. Configure:
+   - Build Command: bash install.sh
+   - Start Command: node bot.js
+
+6. Add Environment Variables:
+   - BOT_TOKEN = your Discord bot token
+   - SELFBOT_TOKEN = your selfbot token (optional)
+
+7. Click "Create Web Service"
+
+8. Wait 5-10 minutes for first deployment
+
+═══════════════════════════════════════════════════════════
+✅ THE INSTALL.SH SCRIPT WILL AUTOMATICALLY:
+═══════════════════════════════════════════════════════════
+
+✓ Install Python3 and pip
+✓ Install ffmpeg for video processing
+✓ Install yt-dlp for YouTube/Instagram/TikTok downloads
+✓ Install all Node.js dependencies
+
+═══════════════════════════════════════════════════════════
+🎬 VIDEO DOWNLOADER WILL WORK FOR:
+═══════════════════════════════════════════════════════════
+
+✓ YouTube videos
+✓ Instagram Reels
+✓ TikTok videos
+✓ RedGifs (using API)
+✓ And many more platforms
+
+All videos automatically compressed to under 10MB!
+
+═══════════════════════════════════════════════════════════

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: luna-bot
+    env: node
+    buildCommand: |
+      apt-get update
+      apt-get install -y python3 python3-pip ffmpeg
+      pip3 install -U yt-dlp
+      npm install
+    startCommand: node bot.js
+    envVars:
+      - key: NODE_VERSION
+        value: 20.11.0
